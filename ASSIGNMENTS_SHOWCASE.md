@@ -195,9 +195,9 @@ This showcase currently includes projects involving:
 |   3 | **React Card UI**           | [GitHub](https://github.com/abraheemcoder/react-card-ui.git)       |
 |     |                             | [Live Demo](https://react-card-ui-03.vercel.app/)                  |
 |     |                             | [Alternative Live Demo](https://react-card-ui-03.netlify.app/)     |
-|   4 | **React Advice App**        | [GitHub]()                                                         |
-|     |                             | [Live Demo]()                                                      |
-|     |                             | [Alternative Live Demo]()                                          |
+|   4 | **React Advice App**        | [GitHub](https://github.com/abraheemcoder/react-advice-app.git)                                                         |
+|     |                             | [Live Demo](https://react-advice-app-04.vercel.app/)                                                      |
+|     |                             | [Alternative Live Demo](https://react-advice-app-04.netlify.app/)                                          |
 |   5 | **React Auth System**       | [GitHub]()                                                         |
 |     |                             | [Live Demo]()                                                      |
 |     |                             | [Alternative Live Demo]()                                          |

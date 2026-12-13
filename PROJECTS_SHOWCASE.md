@@ -1,4 +1,4 @@
-# Web Development Projects Showcase
+<!-- # Web Development Projects Showcase
 
 A curated collection of web development projects built throughout my learning journey, from foundational HTML and CSS exercises to JavaScript applications, API-based projects, hackathons, and React development.
 
@@ -230,4 +230,4 @@ This showcase currently includes projects involving:
 
 ---
 
-_Last updated: November 2026_
+_Last updated: November 2026_ -->
