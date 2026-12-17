@@ -1,4 +1,4 @@
-# Web Development Projects Showcase
+# SMIT - Web Development Assignment Showcase
 
 A curated collection of web development projects built throughout my learning journey, from foundational HTML and CSS exercises to JavaScript applications, API-based projects, hackathons, and React development.
 
@@ -195,15 +195,15 @@ This showcase currently includes projects involving:
 |   3 | **React Card UI**           | [GitHub](https://github.com/abraheemcoder/react-card-ui.git)       |
 |     |                             | [Live Demo](https://react-card-ui-03.vercel.app/)                  |
 |     |                             | [Alternative Live Demo](https://react-card-ui-03.netlify.app/)     |
-|   4 | **React Advice App**        | [GitHub](https://github.com/abraheemcoder/react-advice-app.git)                                                         |
-|     |                             | [Live Demo](https://react-advice-app-04.vercel.app/)                                                      |
-|     |                             | [Alternative Live Demo](https://react-advice-app-04.netlify.app/)                                          |
+|   4 | **React Advice App**        | [GitHub](https://github.com/abraheemcoder/react-advice-app.git)    |
+|     |                             | [Live Demo](https://react-advice-app-04.vercel.app/)               |
+|     |                             | [Alternative Live Demo](https://react-advice-app-04.netlify.app/)  |
 |   5 | **React Auth System**       | [GitHub]()                                                         |
 |     |                             | [Live Demo]()                                                      |
 |     |                             | [Alternative Live Demo]()                                          |
-|   6 | **React Todo App**          | [GitHub]()                                                         |
-|     |                             | [Live Demo]()                                                      |
-|     |                             | [Alternative Live Demo]()                                          |
+|   6 | **React Todo App**          | [GitHub](https://github.com/abraheemcoder/react-todo-app.git)      |
+|     |                             | [Live Demo](https://react-todo-app-06.vercel.app/)                 |
+|     |                             | [Alternative Live Demo](https://react-todo-app-06.netlify.app/)    |
 |   7 | **React Gallery App**       | [GitHub]()                                                         |
 |     |                             | [Live Demo]()                                                      |
 |     |                             | [Alternative Live Demo]()                                          |
@@ -230,4 +230,4 @@ This showcase currently includes projects involving:
 
 ---
 
-_Last updated: November 2026_
+_Last updated: December 2026_
