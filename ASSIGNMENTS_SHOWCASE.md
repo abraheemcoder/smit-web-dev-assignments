@@ -55,32 +55,32 @@ This showcase currently includes projects involving:
 
 ## HTML Projects
 
-|   # | Project                                 | Source Code & Live Demo   |
-| --: | --------------------------------------- | ------------------------- |
-|   1 | **HTML Structure**                      | [GitHub]()                |
-|     |                                         | [Live Demo]()             |
-|     |                                         | [Alternative Live Demo]() |
-|   2 | **HTML Text Formatting Elements**       | [GitHub]()                |
-|     |                                         | [Live Demo]()             |
-|     |                                         | [Alternative Live Demo]() |
-|   3 | **Basic HTML E-commerce Store**         | [GitHub]()                |
-|     |                                         | [Live Demo]()             |
-|     |                                         | [Alternative Live Demo]() |
-|   4 | **Basic HTML E-commerce Product Store** | [GitHub]()                |
-|     |                                         | [Live Demo]()             |
-|     |                                         | [Alternative Live Demo]() |
-|   5 | **HTML E-Commerce Store**               | [GitHub]()                |
-|     |                                         | [Live Demo]()             |
-|     |                                         | [Alternative Live Demo]() |
-|   6 | **HTML Table**                          | [GitHub]()                |
-|     |                                         | [Live Demo]()             |
-|     |                                         | [Alternative Live Demo]() |
-|   7 | **HTML Chess Board**                    | [GitHub]()                |
-|     |                                         | [Live Demo]()             |
-|     |                                         | [Alternative Live Demo]() |
-|   8 | **HTML Student Registration Form**      | [GitHub]()                |
-|     |                                         | [Live Demo]()             |
-|     |                                         | [Alternative Live Demo]() |
+|   # | Project                                 | Source Code & Live Demo                                         |
+| --: | --------------------------------------- | --------------------------------------------------------------- |
+|   1 | **HTML Structure**                      | [GitHub](https://github.com/abraheemcoder/html-structure.git)   |
+|     |                                         | [Live Demo](https://html-structure-001.vercel.app/)             |
+|     |                                         | [Alternative Live Demo](https://html-structure-01.netlify.app/) |
+|   2 | **HTML Text Formatting Elements**       | [GitHub]()                                                      |
+|     |                                         | [Live Demo]()                                                   |
+|     |                                         | [Alternative Live Demo]()                                       |
+|   3 | **Basic HTML E-commerce Store**         | [GitHub]()                                                      |
+|     |                                         | [Live Demo]()                                                   |
+|     |                                         | [Alternative Live Demo]()                                       |
+|   4 | **Basic HTML E-commerce Product Store** | [GitHub]()                                                      |
+|     |                                         | [Live Demo]()                                                   |
+|     |                                         | [Alternative Live Demo]()                                       |
+|   5 | **HTML E-Commerce Store**               | [GitHub]()                                                      |
+|     |                                         | [Live Demo]()                                                   |
+|     |                                         | [Alternative Live Demo]()                                       |
+|   6 | **HTML Table**                          | [GitHub]()                                                      |
+|     |                                         | [Live Demo]()                                                   |
+|     |                                         | [Alternative Live Demo]()                                       |
+|   7 | **HTML Chess Board**                    | [GitHub]()                                                      |
+|     |                                         | [Live Demo]()                                                   |
+|     |                                         | [Alternative Live Demo]()                                       |
+|   8 | **HTML Student Registration Form**      | [GitHub]()                                                      |
+|     |                                         | [Live Demo]()                                                   |
+|     |                                         | [Alternative Live Demo]()                                       |
 
 ---
 
