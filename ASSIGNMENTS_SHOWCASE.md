@@ -69,9 +69,9 @@ This showcase currently includes projects involving:
 |   4 | **Basic HTML E-commerce With Products Images** | [GitHub](https://github.com/abraheemcoder/basic-html-ecommerce-with-products-image.git) |
 |     |                                                | [Live Demo](https://basic-html-ecommerce-with-products.vercel.app/)                     |
 |     |                                                | [Alternative Live Demo](https://basic-html-ecommerce-with-products-image.netlify.app/)  |
-|   5 | **HTML E-Commerce Store**                      | [GitHub]()                                                                              |
-|     |                                                | [Live Demo]()                                                                           |
-|     |                                                | [Alternative Live Demo]()                                                               |
+|   5 | **HTML E-Commerce Store**                      | [GitHub](https://github.com/abraheemcoder/html-ecommerce-store.git)                     |
+|     |                                                | [Live Demo](https://html-ecommerce-store-05.vercel.app/)                                |
+|     |                                                | [Alternative Live Demo](https://html-ecommerce-store-005.netlify.app/)                  |
 |   6 | **HTML Table**                                 | [GitHub]()                                                                              |
 |     |                                                | [Live Demo]()                                                                           |
 |     |                                                | [Alternative Live Demo]()                                                               |
