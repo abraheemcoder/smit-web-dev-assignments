@@ -55,32 +55,32 @@ This showcase currently includes projects involving:
 
 ## HTML Projects
 
-|   # | Project                                 | Source Code & Live Demo                                                   |
-| --: | --------------------------------------- | ------------------------------------------------------------------------- |
-|   1 | **HTML Structure**                      | [GitHub](https://github.com/abraheemcoder/html-structure.git)             |
-|     |                                         | [Live Demo](https://html-structure-001.vercel.app/)                       |
-|     |                                         | [Alternative Live Demo](https://html-structure-01.netlify.app/)           |
-|   2 | **HTML Formatting Elements**            | [GitHub](https://github.com/abraheemcoder/html-formatting-elements.git)   |
-|     |                                         | [Live Demo](https://html-formatting-elements.vercel.app/)                 |
-|     |                                         | [Alternative Live Demo](https://html-formatting-elements.netlify.app/)    |
-|   3 | **Basic HTML E-commerce Store**         | [GitHub](https://github.com/abraheemcoder/basic-html-ecommerce-store.git) |
-|     |                                         | [Live Demo](https://basic-html-ecommerce-store-03.vercel.app/)            |
-|     |                                         | [Alternative Live Demo](https://basic-html-ecommerce-store.netlify.app/)  |
-|   4 | **Basic HTML E-commerce Product Store** | [GitHub]()                                                                |
-|     |                                         | [Live Demo]()                                                             |
-|     |                                         | [Alternative Live Demo]()                                                 |
-|   5 | **HTML E-Commerce Store**               | [GitHub]()                                                                |
-|     |                                         | [Live Demo]()                                                             |
-|     |                                         | [Alternative Live Demo]()                                                 |
-|   6 | **HTML Table**                          | [GitHub]()                                                                |
-|     |                                         | [Live Demo]()                                                             |
-|     |                                         | [Alternative Live Demo]()                                                 |
-|   7 | **HTML Chess Board**                    | [GitHub]()                                                                |
-|     |                                         | [Live Demo]()                                                             |
-|     |                                         | [Alternative Live Demo]()                                                 |
-|   8 | **HTML Student Registration Form**      | [GitHub]()                                                                |
-|     |                                         | [Live Demo]()                                                             |
-|     |                                         | [Alternative Live Demo]()                                                 |
+|   # | Project                                        | Source Code & Live Demo                                                                 |
+| --: | ---------------------------------------------- | --------------------------------------------------------------------------------------- |
+|   1 | **HTML Structure**                             | [GitHub](https://github.com/abraheemcoder/html-structure.git)                           |
+|     |                                                | [Live Demo](https://html-structure-001.vercel.app/)                                     |
+|     |                                                | [Alternative Live Demo](https://html-structure-01.netlify.app/)                         |
+|   2 | **HTML Formatting Elements**                   | [GitHub](https://github.com/abraheemcoder/html-formatting-elements.git)                 |
+|     |                                                | [Live Demo](https://html-formatting-elements.vercel.app/)                               |
+|     |                                                | [Alternative Live Demo](https://html-formatting-elements.netlify.app/)                  |
+|   3 | **Basic HTML E-commerce Store**                | [GitHub](https://github.com/abraheemcoder/basic-html-ecommerce-store.git)               |
+|     |                                                | [Live Demo](https://basic-html-ecommerce-store-03.vercel.app/)                          |
+|     |                                                | [Alternative Live Demo](https://basic-html-ecommerce-store.netlify.app/)                |
+|   4 | **Basic HTML E-commerce With Products Images** | [GitHub](https://github.com/abraheemcoder/basic-html-ecommerce-with-products-image.git) |
+|     |                                                | [Live Demo](https://basic-html-ecommerce-with-products.vercel.app/)                     |
+|     |                                                | [Alternative Live Demo](https://basic-html-ecommerce-with-products-image.netlify.app/)  |
+|   5 | **HTML E-Commerce Store**                      | [GitHub]()                                                                              |
+|     |                                                | [Live Demo]()                                                                           |
+|     |                                                | [Alternative Live Demo]()                                                               |
+|   6 | **HTML Table**                                 | [GitHub]()                                                                              |
+|     |                                                | [Live Demo]()                                                                           |
+|     |                                                | [Alternative Live Demo]()                                                               |
+|   7 | **HTML Chess Board**                           | [GitHub]()                                                                              |
+|     |                                                | [Live Demo]()                                                                           |
+|     |                                                | [Alternative Live Demo]()                                                               |
+|   8 | **HTML Student Registration Form**             | [GitHub]()                                                                              |
+|     |                                                | [Live Demo]()                                                                           |
+|     |                                                | [Alternative Live Demo]()                                                               |
 
 ---
 
