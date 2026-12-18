@@ -78,9 +78,9 @@ This showcase currently includes projects involving:
 |   7 | **HTML Chess Board**                           | [GitHub](https://github.com/abraheemcoder/html-chess-board.git)                         |
 |     |                                                | [Live Demo](https://html-chess-board-07.vercel.app/)                                    |
 |     |                                                | [Alternative Live Demo](https://html-chess-board-007.netlify.app/)                      |
-|   8 | **HTML Student Registration Form**             | [GitHub]()                                                                              |
-|     |                                                | [Live Demo]()                                                                           |
-|     |                                                | [Alternative Live Demo]()                                                               |
+|   8 | **HTML Student Registration Form**             | [GitHub](https://github.com/abraheemcoder/html-student-registration-form.git)           |
+|     |                                                | [Live Demo](https://html-student-registration-form-008.vercel.app/)                     |
+|     |                                                | [Alternative Live Demo](https://html-student-registration-form-008.netlify.app/)        |
 
 ---
 
@@ -184,41 +184,48 @@ This showcase currently includes projects involving:
 
 ## React Projects
 
-|   # | Project                     | Source Code & Live Demo                                            |
-| --: | --------------------------- | ------------------------------------------------------------------ |
-|   1 | **React Setup**             | [GitHub](https://github.com/abraheemcoder/react-setup.git)         |
-|     |                             | [Live Demo](https://react-setup-001.vercel.app/)                   |
-|     |                             | [Alternative Live Demo](https://react-setup-01.netlify.app/)       |
-|   2 | **React Counter App**       | [GitHub](https://github.com/abraheemcoder/react-counter-app.git)   |
-|     |                             | [Live Demo](https://react-counter-app-002.vercel.app/)             |
-|     |                             | [Alternative Live Demo](https://react-counter-app-02.netlify.app/) |
-|   3 | **React Card UI**           | [GitHub](https://github.com/abraheemcoder/react-card-ui.git)       |
-|     |                             | [Live Demo](https://react-card-ui-03.vercel.app/)                  |
-|     |                             | [Alternative Live Demo](https://react-card-ui-03.netlify.app/)     |
-|   4 | **React Advice App**        | [GitHub](https://github.com/abraheemcoder/react-advice-app.git)    |
-|     |                             | [Live Demo](https://react-advice-app-04.vercel.app/)               |
-|     |                             | [Alternative Live Demo](https://react-advice-app-04.netlify.app/)  |
-|   5 | **React Auth System**       | [GitHub]()                                                         |
-|     |                             | [Live Demo]()                                                      |
-|     |                             | [Alternative Live Demo]()                                          |
-|   6 | **React Todo App**          | [GitHub](https://github.com/abraheemcoder/react-todo-app.git)      |
-|     |                             | [Live Demo](https://react-todo-app-06.vercel.app/)                 |
-|     |                             | [Alternative Live Demo](https://react-todo-app-06.netlify.app/)    |
-|   7 | **React Gallery App**       | [GitHub]()                                                         |
-|     |                             | [Live Demo]()                                                      |
-|     |                             | [Alternative Live Demo]()                                          |
-|   8 | **React Router Dom App**    | [GitHub]()                                                         |
-|     |                             | [Live Demo]()                                                      |
-|     |                             | [Alternative Live Demo]()                                          |
-|   9 | **React Firebase Blog App** | [GitHub]()                                                         |
-|     |                             | [Live Demo]()                                                      |
-|     |                             | [Alternative Live Demo]()                                          |
-|  10 | **React Redux Counter App** | [GitHub]()                                                         |
-|     |                             | [Live Demo]()                                                      |
-|     |                             | [Alternative Live Demo]()                                          |
-|  11 | **React Redux Todo App**    | [GitHub]()                                                         |
-|     |                             | [Live Demo]()                                                      |
-|     |                             | [Alternative Live Demo]()                                          |
+|   # | Project               | Source Code & Live Demo                                            |
+| --: | --------------------- | ------------------------------------------------------------------ |
+|   1 | **React Setup**       | [GitHub](https://github.com/abraheemcoder/react-setup.git)         |
+|     |                       | [Live Demo](https://react-setup-001.vercel.app/)                   |
+|     |                       | [Alternative Live Demo](https://react-setup-01.netlify.app/)       |
+|   2 | **React Counter App** | [GitHub](https://github.com/abraheemcoder/react-counter-app.git)   |
+|     |                       | [Live Demo](https://react-counter-app-002.vercel.app/)             |
+|     |                       | [Alternative Live Demo](https://react-counter-app-02.netlify.app/) |
+|   3 | **React Card UI**     | [GitHub](https://github.com/abraheemcoder/react-card-ui.git)       |
+|     |                       | [Live Demo](https://react-card-ui-03.vercel.app/)                  |
+|     |                       | [Alternative Live Demo](https://react-card-ui-03.netlify.app/)     |
+|   4 | **React Advice App**  | [GitHub](https://github.com/abraheemcoder/react-advice-app.git)    |
+|     |                       | [Live Demo](https://react-advice-app-04.vercel.app/)               |
+|     |                       | [Alternative Live Demo](https://react-advice-app-04.netlify.app/)  |
+
+<!--
+| 5    | **React Auth System** | [GitHub]()                                                         |
+|      |                       | [Live Demo]()                                                      |
+|      |                       | [Alternative Live Demo]()                                          |
+-->
+
+| 6 | **React Todo App** | [GitHub](https://github.com/abraheemcoder/react-todo-app.git) |
+| | | [Live Demo](https://react-todo-app-06.vercel.app/) |
+| | | [Alternative Live Demo](https://react-todo-app-06.netlify.app/) |
+
+<!--
+| 7    | **React Gallery App**       | [GitHub]()                                                         |
+|      |                             | [Live Demo]()                                                      |
+|      |                             | [Alternative Live Demo]()                                          |
+|    8 | **React Router Dom App**    | [GitHub]()                                                         |
+|      |                             | [Live Demo]()                                                      |
+|      |                             | [Alternative Live Demo]()                                          |
+|    9 | **React Firebase Blog App** | [GitHub]()                                                         |
+|      |                             | [Live Demo]()                                                      |
+|      |                             | [Alternative Live Demo]()                                          |
+|   10 | **React Redux Counter App** | [GitHub]()                                                         |
+|      |                             | [Live Demo]()                                                      |
+|      |                             | [Alternative Live Demo]()                                          |
+|   11 | **React Redux Todo App**    | [GitHub]()                                                         |
+|      |                             | [Live Demo]()                                                      |
+|      |                             | [Alternative Live Demo]()                                          |
+ -->
 
 ---
 
