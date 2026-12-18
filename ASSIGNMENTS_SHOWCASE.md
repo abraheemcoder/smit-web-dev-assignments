@@ -72,9 +72,9 @@ This showcase currently includes projects involving:
 |   5 | **HTML E-Commerce Store**                      | [GitHub](https://github.com/abraheemcoder/html-ecommerce-store.git)                     |
 |     |                                                | [Live Demo](https://html-ecommerce-store-05.vercel.app/)                                |
 |     |                                                | [Alternative Live Demo](https://html-ecommerce-store-005.netlify.app/)                  |
-|   6 | **HTML Table**                                 | [GitHub]()                                                                              |
-|     |                                                | [Live Demo]()                                                                           |
-|     |                                                | [Alternative Live Demo]()                                                               |
+|   6 | **HTML Student Mark Report**                   | [GitHub](https://github.com/abraheemcoder/html-student-mark-report.git)                                                                              |
+|     |                                                | [Live Demo](https://html-student-mark-report.vercel.app/)                                                                           |
+|     |                                                | [Alternative Live Demo](https://html-student-mark-report.netlify.app/)                                                               |
 |   7 | **HTML Chess Board**                           | [GitHub]()                                                                              |
 |     |                                                | [Live Demo]()                                                                           |
 |     |                                                | [Alternative Live Demo]()                                                               |
