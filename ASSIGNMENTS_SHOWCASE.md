@@ -34,7 +34,7 @@ This showcase currently includes projects involving:
 
 ---
 
-## Hackathon Projects
+<!-- ## Hackathon Projects
 
 |   # | Project              | Source Code & Live Demo   |
 | --: | -------------------- | ------------------------- |
@@ -51,7 +51,7 @@ This showcase currently includes projects involving:
 |     |                      | [Live Demo]()             |
 |     |                      | [Alternative Live Demo]() |
 
----
+--- -->
 
 ## HTML Projects
 
@@ -72,19 +72,19 @@ This showcase currently includes projects involving:
 |   5 | **HTML E-Commerce Store**                      | [GitHub](https://github.com/abraheemcoder/html-ecommerce-store.git)                     |
 |     |                                                | [Live Demo](https://html-ecommerce-store-05.vercel.app/)                                |
 |     |                                                | [Alternative Live Demo](https://html-ecommerce-store-005.netlify.app/)                  |
-|   6 | **HTML Student Mark Report**                   | [GitHub](https://github.com/abraheemcoder/html-student-mark-report.git)                                                                              |
-|     |                                                | [Live Demo](https://html-student-mark-report.vercel.app/)                                                                           |
-|     |                                                | [Alternative Live Demo](https://html-student-mark-report.netlify.app/)                                                               |
-|   7 | **HTML Chess Board**                           | [GitHub]()                                                                              |
-|     |                                                | [Live Demo]()                                                                           |
-|     |                                                | [Alternative Live Demo]()                                                               |
+|   6 | **HTML Student Mark Report**                   | [GitHub](https://github.com/abraheemcoder/html-student-mark-report.git)                 |
+|     |                                                | [Live Demo](https://html-student-mark-report.vercel.app/)                               |
+|     |                                                | [Alternative Live Demo](https://html-student-mark-report.netlify.app/)                  |
+|   7 | **HTML Chess Board**                           | [GitHub](https://github.com/abraheemcoder/html-chess-board.git)                         |
+|     |                                                | [Live Demo](https://html-chess-board-07.vercel.app/)                                    |
+|     |                                                | [Alternative Live Demo](https://html-chess-board-007.netlify.app/)                      |
 |   8 | **HTML Student Registration Form**             | [GitHub]()                                                                              |
 |     |                                                | [Live Demo]()                                                                           |
 |     |                                                | [Alternative Live Demo]()                                                               |
 
 ---
 
-## CSS & CSS Framework Projects
+<!-- ## CSS & CSS Framework Projects
 
 |   # | Project                           | Source Code & Live Demo   |
 | --: | --------------------------------- | ------------------------- |
@@ -180,7 +180,7 @@ This showcase currently includes projects involving:
 |     |                                                      | [Live Demo]()             |
 |     |                                                      | [Alternative Live Demo]() |
 
----
+--- -->
 
 ## React Projects
 
